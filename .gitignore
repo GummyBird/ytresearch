@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+report_*.md
+.claude/
+.python-version
